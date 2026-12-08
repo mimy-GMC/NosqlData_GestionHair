@@ -13,36 +13,31 @@ Cette API permet de gérer des profils utilisateurs (travailleurs) et des coiffu
 ## Installation
 
 1. Clonez le repository :  
-git clone https://github.com/votre-utilisateur/votre-repo.git
+git clone https://github.com/votre-utilisateur/votre-repo.git  
 cd votre-repo
 
-2. Installez les dépendances :
-
+2. Installez les dépendances :  
 npm install
 
-3. Créez un fichier .env à la racine du projet avec les variables suivantes :
-
-MONGODB_URI=mongodb://root:example@localhost:27017/coiffure-africaine?authSource=admin
+4. Créez un fichier .env à la racine du projet avec les variables suivantes :  
+MONGODB_URI=mongodb://root:example@localhost:27017/coiffure-africaine?authSource=admin  
 PORT=3000
 
-4. Démarrez les services avec Docker Compose :
-
+4. Démarrez les services avec Docker Compose :  
 docker compose up
 
-5. Démarrez l'application avec :
-
+5. Démarrez l'application avec :  
 npm start 
 
-6. Ou le démarrez en mode développement (rechargement automatique lors des modifications) :
-
+6. Ou le démarrez en mode développement (rechargement automatique lors des modifications) :  
 npm run dev
 
-7. L'application sera disponible à l'adresse :
-
+7. L'application sera disponible à l'adresse :  
  http://localhost:3000.
 
-8. Routes API
-## Postman
+8. Routes API :
+
+### Postman
 je l'ai utilisé pour tester mes routes créées.
 
 Profils
@@ -104,7 +99,6 @@ Filtres pour les Coiffures
 
 
 ## Documentation Swagger
-
 La documentation de l'API est disponible à l'adresse http://localhost:3000/api-docs.
 
 ## Auteurs
