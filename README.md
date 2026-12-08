@@ -12,10 +12,9 @@ Cette API permet de gérer des profils utilisateurs (travailleurs) et des coiffu
 
 ## Installation
 
-1. Clonez le repository :
-'''
-   git clone https://github.com/votre-utilisateur/votre-repo.git
-   cd votre-repo
+1. Clonez le repository :  
+git clone https://github.com/votre-utilisateur/votre-repo.git
+cd votre-repo
 
 2. Installez les dépendances :
 
